@@ -1,0 +1,14 @@
+ * feat : ✨
+ * gitignore : 🙈
+ * refactor : 🎨
+ * fix : 🐛
+ * chore : 🧹
+ * docs : 📚
+ * style : 💄
+ * test : 🧪
+ * perf : ⚡️
+ * ci : 🚀
+ * build : 🛠
+ * revert : ⏪
+ * release : 🏷
+ * security : 🔒
